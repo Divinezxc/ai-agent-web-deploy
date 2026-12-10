@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Agent Console</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="hero">
+      <h1>AI Agent Console</h1>
+      <p class="subtitle">Интерактивная панель мониторинга и тестовых событий</p>
+    </header>
+
+    <section class="grid">
+      <article class="card">
+        <h2>Состояние сервиса</h2>
+        <div class="status-row">
+          <span id="statusDot" class="dot dot-wait"></span>
+          <span id="statusText">Статус неизвестен</span>
+        </div>
+        <button id="checkStatus" class="btn btn-primary">Проверить статус</button>
+        <p id="statusDetail" class="muted">Нажмите кнопку для проверки.</p>
+      </article>
+
+      <article class="card">
+        <h2>Счётчик кликов</h2>
+        <div id="clickCount" class="counter">0</div>
+        <div class="btn-row">
+          <button id="clickBtn" class="btn">Кликнуть</button>
+          <button id="resetBtn" class="btn btn-ghost">Сброс</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>Время работы</h2>
+        <div id="uptime" class="counter small">00:00:00</div>
+        <p class="muted">С момента открытия страницы</p>
+      </article>
+
+      <article class="card">
+        <h2>Генератор событий</h2>
+        <div class="btn-row">
+          <button id="genOne" class="btn">Сгенерировать событие</button>
+          <button id="toggleStream" class="btn btn-primary">Старт потока</button>
+        </div>
+        <p class="muted">Поток создаёт тестовые логи в реальном времени.</p>
+      </article>
+    </section>
+
+    <section class="card logs-card">
+      <div class="logs-head">
+        <h2>Живой журнал</h2>
+        <button id="clearLogs" class="btn btn-ghost btn-small">Очистить</button>
+      </div>
+      <ul id="logList" class="log-list"></ul>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
