@@ -95,3 +95,5 @@ python -m http.server 8080
   - приложение поднято локальным HTTP-сервером на порту **8080**;
   - проверка `http://localhost:8080` вернула **HTTP 200**.
 - Ведётся подробный журнал в `agent_run.log`.
+![AI Agent Console — запуск и поток событий](a8a6aaf4-f1ce-4696-801a-2432a326c4ea.jpg)
+![AI Agent Console — счётчик кликов и журнал](f9522132-3a8b-4ff9-8e79-4fb3a4ed3f7c.jpg)
